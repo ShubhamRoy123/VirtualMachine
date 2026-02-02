@@ -1,6 +1,0 @@
-D:/c++project/Virtualmachine/build/CMakeFiles/vm.dir
-D:/c++project/Virtualmachine/build/CMakeFiles/vm_tests.dir
-D:/c++project/Virtualmachine/build/CMakeFiles/assembler_tool.dir
-D:/c++project/Virtualmachine/build/CMakeFiles/RUN_TESTS.dir
-D:/c++project/Virtualmachine/build/CMakeFiles/ALL_BUILD.dir
-D:/c++project/Virtualmachine/build/CMakeFiles/ZERO_CHECK.dir

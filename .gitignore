@@ -1,0 +1,19 @@
+# Build artifacts
+/build/
+
+# VS Code
+.vscode/
+
+# Binary files
+*.bin
+*.exe
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+Test.log
+CTestCostData.txt
+test.asm
+test.tokens
