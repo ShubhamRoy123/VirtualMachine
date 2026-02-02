@@ -1,0 +1,10 @@
+^D:\C++PROJECT\VIRTUALMACHINE\BUILD\CMAKEFILES\379BA1B777F6248F8F0BEB77DA951F5B\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/c++project/Virtualmachine/build -BD:/c++project/Virtualmachine/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/c++project/Virtualmachine/build/VirtualMachine.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
